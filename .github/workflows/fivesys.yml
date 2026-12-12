@@ -1,0 +1,13 @@
+name: Fivesys CI/CD          # nombre que verás en la pestaña Actions (libre)
+
+on:                          # CUÁNDO se ejecuta (obligatorio)
+  push:
+    branches: [main]
+  workflow_dispatch:         # agrega un botón para correrlo a mano
+
+jobs:                        # QUÉ hace (obligatorio)
+  build:                     # id del job (libre, sin espacios)
+    runs-on: ubuntu-latest   # en qué máquina (obligatorio por job)
+    steps:                   # lista de pasos, en orden
+      - name: Saludo
+        run: echo "Hola desde GitHub Actions"
